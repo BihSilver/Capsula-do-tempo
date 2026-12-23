@@ -1,0 +1,12 @@
+{
+  "name": "capsula-tempo-2027",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Cápsula do Tempo 2027 - Time Conquista",
+  "scripts": {
+    "dev": "node --env-file-if-exists=.env.local scripts/dev.cjs",
+    "start": "node --env-file-if-exists=.env.local scripts/dev.cjs",
+    "test": "node --test scripts/test.cjs"
+  },
+  "engines": {"node": "22.x"}
+}
